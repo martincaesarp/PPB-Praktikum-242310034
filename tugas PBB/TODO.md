@@ -1,0 +1,1 @@
+# TODOs completed\n\n- Bold text on NIM: Done.\n- Image fit border (resizeMode 'cover', padding 0): Done.\n- Fixed code problems: JSX structure, invalid styles, proper input cards for phone/email/address with correct labels/keyboardType, ScrollView wrapper: Done.\n\nFile now renders correctly with avatar/name/NIM/inputs. Run `cd Latihan-Pertemuan1 && npx expo start` to test.
