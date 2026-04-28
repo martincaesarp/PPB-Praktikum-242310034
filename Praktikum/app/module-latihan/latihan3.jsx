@@ -1,2 +1,2 @@
-export { default } from "@/components/module-latihan/latihan3/index";
+export { default } from "@/components/module-latihan/latihan3/quiz";
 

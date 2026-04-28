@@ -1,7 +1,6 @@
-import React from "react";
-import { View, Text, TouchableOpacity, Image } from "react-native";
-import { styles } from "../styles/StyleApps";
 import AntDesign from "@expo/vector-icons/AntDesign";
+import { Image, Text, TouchableOpacity, View } from "react-native";
+import { styles } from "../styles/StyleApps";
 
 const CTABook = ({ book }) => {
   return (
@@ -28,7 +27,7 @@ const CTAImage = ({ book }) => {
   return (
     <View style={{ position: "relative" }}>
       <Image
-        source={{ uri: book.img }}
+        source={book.img}
         style={[styles.new_book_img, styles.shadow]}
         resizeMode="cover"
       />

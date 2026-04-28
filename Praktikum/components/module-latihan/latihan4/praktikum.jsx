@@ -1,9 +1,10 @@
 import { ScrollView, StatusBar, Text, View } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { ListBook } from "../../../constants/list_book";
-import Header from "../components/Header";
+import BookCollectioins from "./components/BookCollectioins";
 import Categoriesnav from "./components/Categories";
 import CTABook from "./components/CTABook";
+import Header from "./components/Header";
 import { color_list, styles } from "./styles/StyleApps";
 
 export default function HomeScreen() {
@@ -26,7 +27,7 @@ export default function HomeScreen() {
           <Categoriesnav />
           <BookCollectioins books={ListBook} />
         </View>
-        {/* END MAIN CONTENT */}
+        {/* MAIN CONTENT */}
 
         {/* FOOTER */}
         <View>
